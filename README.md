@@ -14,7 +14,8 @@ It allows users to search for any city and displays real-time weather details li
 - JavaScript
 
 ## 📷 Screenshot
-*(Add a screenshot of your app here for better presentation)*
+<img width="643" height="953" alt="image" src="https://github.com/user-attachments/assets/bc98ea4b-60b3-46a1-880c-71f45b9ba3cf" />
+
 
 ## 📌 How to Run
 1. Clone this repo:  
